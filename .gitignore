@@ -1,14 +1,4 @@
 # Keep full inputs, local overrides and derived data outside the shared example.
-/data/*
-!/data/dictionary.tsv
-!/data/manifest.tsv
-!/data/example/
-/data/example/*
-!/data/example/README.md
-!/data/example/counts.tsv
-!/data/example/environment.tsv
-!/data/example/coordinates.tsv
-!/data/example/context.tsv
 /results/*
 !/results/README.md
 /work/
@@ -34,12 +24,11 @@
 *.fastq
 *.fasta
 *.biom
-!data/dictionary.tsv
-!data/manifest.tsv
-!data/example/counts.tsv
-!data/example/environment.tsv
-!data/example/coordinates.tsv
-!data/example/context.tsv
+
+# Allow only the paired GlobalFungi 6 inputs under data/.
+/data/*
+!/data/GlobalFungi_6_sample_metadata.txt.gz
+!/data/GlobalFungi_6_species_abundance_ITS1_ITS2.txt.gz
 
 # Local environments and credentials
 .env

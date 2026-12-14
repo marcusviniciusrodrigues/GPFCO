@@ -6,7 +6,7 @@ Research materials for *Global patterns of fungal community organization along a
 
 How do fungal communities vary across terrestrial habitats? This study uses GlobalFungi data to examine whether recurrent assemblages form discrete groups or overlap along a compositional continuum. It compares diversity, geographic and habitat distributions, assigned lifestyles and indicator taxa, then assesses how much variation in composition is associated with soil properties.
 
-> **In preparation.** This repository currently contains documentation and templates. The authors will add the analysis scripts and a partial, processed example dataset. The complete study dataset is excluded. The example will illustrate selected procedures and cannot reproduce the full study estimates.
+> **In preparation.** This repository currently contains documentation and templates. The authors will add the analysis scripts and a matching subset of the two GlobalFungi 6 tables. The complete study dataset is excluded. The example will illustrate selected procedures and cannot reproduce the full study estimates.
 
 ## Explore the workflow
 
@@ -20,11 +20,21 @@ How do fungal communities vary across terrestrial habitats? This study uses Glob
 
 Use one script per row. The filenames above omit the extension until the authors add the original R or Python implementation. Table 1 combines results from stages 02–05.
 
+## GlobalFungi 6 inputs
+
+The `data/` directory is reserved for two gzip-compressed text files from [GlobalFungi](https://globalfungi.com/).
+
+| Input | Path |
+|---|---|
+| Sample metadata | `data/GlobalFungi_6_sample_metadata.txt.gz` |
+| Species abundances from ITS1 and ITS2 | `data/GlobalFungi_6_species_abundance_ITS1_ITS2.txt.gz` |
+
+Keep the same sample identifiers in both files. Stage 01 links records by sample ID. Write intermediate files to `work/` and generated outputs to `results/`.
+
 ## Where to start
 
-- **Explore the example** — read the [subset guide](data/example/README.md) and [field dictionary](data/dictionary.tsv). The [file inventory](data/manifest.tsv) will record the source and checksum for each shared file.
 - **Trace a result** — see the [analysis sequence](scripts/README.md) and [output map](results/README.md). The [configuration](config/workflow.json) records paths and study settings.
-- **Adapt a method** — consult the [method references](docs/references.md), [English script template](docs/script_template.md) and [environment notes](environment/README.md).
+- **Adapt a method** — consult the [method references](docs/references.md) and [environment notes](environment/README.md).
 - **Prepare a release** — follow the [contribution and release checklist](CONTRIBUTING.md).
 
 ## Citation and reuse
