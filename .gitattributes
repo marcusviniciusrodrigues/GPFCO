@@ -1,8 +1,0 @@
-* text=auto
-*.md text eol=lf
-*.R text eol=lf
-*.py text eol=lf
-*.json text eol=lf
-*.tsv text eol=lf
-*.cff text eol=lf
-*.lock text eol=lf
