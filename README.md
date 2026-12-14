@@ -2,6 +2,8 @@
 
 *Global patterns of fungal community organization along a compositional continuum*
 
+![Five stages of the GlobalFungi analysis, from filtering 4,676 samples and 474 taxa to comparing six overlapping fungal assemblages and their associations with soil properties.](graphical-abstract.png)
+
 We compared six overlapping fungal assemblages across 4,676 samples, examining diversity, geographic distribution, habitats, indicator taxa, inferred lifestyles and associations with soil properties.
 
 ## Repository
