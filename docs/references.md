@@ -10,4 +10,4 @@ We share these resources to help researchers and other interested readers unders
 | 04 · Ecological interpretation | [FungalTraits](https://doi.org/10.1007/s13225-020-00466-2) · [microeco](https://chiliubio.github.io/microeco/) · [multipatt and IndVal.g](https://emf-creaf.github.io/indicspecies/reference/multipatt.html) |
 | 05 · Composition and soil | [Bray–Curtis](https://vegandevs.github.io/vegan/reference/vegdist.html) · [PERMANOVA](https://vegandevs.github.io/vegan/reference/adonis.html) · [dispersion](https://vegandevs.github.io/vegan/reference/betadisper.html) · [RDA](https://vegandevs.github.io/vegan/reference/cca.html) · [db-RDA and capscale](https://vegandevs.github.io/vegan/reference/dbrda.html) |
 
-Check the bias-corrected Chao1 expression against Methods 3.3, especially when doubletons are present. Verify that installed package defaults match the manuscript. Cite the source of any resampling procedure, mapping library or additional method when the original scripts are added.
+Check the bias-corrected Chao1 expression against Methods 3.3, especially when doubletons are present. Verify that installed package defaults match the manuscript.
