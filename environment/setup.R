@@ -1,5 +1,4 @@
-# Restore the project library only when explicitly invoked from the project root.
-# https://rstudio.github.io/renv/reference/restore.html
+# Restore the project library from renv.lock.
 lock <- "environment/renv.lock"
 if (!file.exists(lock)) stop("Run from the GPFCO repository root.")
 if (getRversion() != "4.6.1") warning("The reference R version is 4.6.1.")

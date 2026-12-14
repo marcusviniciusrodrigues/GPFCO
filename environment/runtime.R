@@ -1,5 +1,4 @@
-# Shared execution settings. Source this file from a numbered script.
-# Each run is isolated from the six manuscript PDFs in results/.
+# Shared settings and functions for the five analysis scripts.
 if (!file.exists("environment/renv.lock")) stop("Run from the GPFCO repository root.")
 lib <- file.path("work", "library", R.version$platform, as.character(getRversion()))
 if (!dir.exists(lib)) stop("Run Rscript --vanilla environment/setup.R first.")
@@ -33,7 +32,6 @@ save_table <- function(x, file) {
 }
 
 record_run <- function(path, sources, parameters) {
-  # Only relative paths and package versions are published in the local record.
   sources <- unique(c(sources, "environment/renv.lock", "environment/runtime.R"))
   sums <- vapply(sources, function(f) digest::digest(file = f, algo = "sha256"),
                  character(1))
@@ -67,7 +65,6 @@ load_groups <- function(x) {
   part$group
 }
 
-# One PDF device per file. Always close it, including after a plotting error.
 draw_pdf <- function(file, width, height, code) {
   pdf(file, width = width, height = height, useDingbats = FALSE, family = "Helvetica")
   on.exit(dev.off())
