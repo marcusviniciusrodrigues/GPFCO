@@ -1,16 +1,16 @@
 # Analysis stages
 
-The five scripts below are reserved for the authors. Use exactly one implementation per stage, with an `.R` or `.py` extension. Each stage can contain several small functions. The [configuration](../config/workflow.json) records the filename stems and dependencies. See the [header template](../docs/script_template.md) and [method documentation](../docs/references.md).
+The five scripts below are reserved for the authors. Use exactly one implementation per stage, with an `.R` or `.py` extension. Each stage can contain several small functions. The [configuration](../config/workflow.json) records the filename stems and dependencies. See the [method documentation](../docs/references.md).
 
-The full workflow starts at 01. A processed subset can enter at the **transformation step of 01** if the count matrix has already been filtered. Stage 02 consumes the transformed matrix. Stages 03, 04 and 05 can run independently after 01 and 02. Use the same sample IDs and refined partition in each branch.
+Start with the [two GlobalFungi 6 inputs](../README.md#globalfungi-6-inputs) at stage 01. Stage 02 consumes the transformed matrix. Stages 03, 04 and 05 can run independently after 01 and 02. Use the same sample IDs and refined partition in each branch.
 
 ## 01 · Data and preprocessing
 
 **Stem** `01_preprocessing` · **Methods** 3.1 and the opening transformation in 3.2
 
-- **Full inputs.** Join the GlobalFungi ITS1/ITS2 abundance table and metadata by sample ID. Exclude the aggregate column. Require at least seven of the six edaphic fields and two coordinates combined. Preserve recorded zeros.
+- **Inputs.** Read the two gzip-compressed tables directly. Map the source identifier to `sample_id` and join the GlobalFungi ITS1/ITS2 abundance table and metadata by this key. Exclude the aggregate column. Require at least seven of the six edaphic fields and two coordinates combined. Preserve recorded zeros.
 - Keep complete binomial identifications and taxa detected in at least 5% of the metadata-eligible samples. Then discard rows with no positive retained count. Log exclusions at each step.
-- **Example inputs.** Read the [filtered subset](../data/example/README.md). Check its declared processing level. Do not silently repeat the study-wide prevalence filter on the smaller sample.
+- **Example inputs.** Check that the metadata and abundance subsets cover the same sample IDs. Document any previous filtering. Prevalence calculated on a subset can differ from prevalence in the full study.
 - **Outputs.** Retain counts, sample-wise relative abundances and their element-wise square roots (Hellinger), plus aligned metadata. Reject duplicate keys, negative counts and zero-sum rows. Relative abundances must sum to one per sample.
 
 ## 02 · Clustering and stability
