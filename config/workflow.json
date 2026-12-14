@@ -5,8 +5,8 @@
   "paths_relative_to": "repository_root",
   "modes": {
     "example": {
-      "input_dir": "data/example",
-      "input_stage": "filtered_counts",
+      "input_dir": "data",
+      "input_stage": "source_tables",
       "work_dir": "work/example",
       "output_dir": "results/example"
     },
@@ -18,10 +18,8 @@
     }
   },
   "example_files": {
-    "counts": "counts.tsv",
-    "environment": "environment.tsv",
-    "coordinates": "coordinates.tsv",
-    "context": "context.tsv"
+    "sample_metadata": "GlobalFungi_6_sample_metadata.txt.gz",
+    "species_abundance_its1_its2": "GlobalFungi_6_species_abundance_ITS1_ITS2.txt.gz"
   },
   "join_key": "sample_id",
   "stages": [
