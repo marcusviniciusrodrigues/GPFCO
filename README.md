@@ -2,6 +2,8 @@
 
 *Global patterns of fungal community organization along a compositional continuum*
 
+![GlobalFungi 5 sampling sites, PCA of six overlapping fungal assemblages, median richness by leading guild and variation explained by soil properties.](graphical-abstract.png)
+
 We compared six overlapping fungal assemblages across 4,676 samples, examining diversity, geographic distribution, habitats, indicator taxa, inferred lifestyles and associations with soil properties.
 
 ## Repository
