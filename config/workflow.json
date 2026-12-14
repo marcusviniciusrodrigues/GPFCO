@@ -1,0 +1,96 @@
+{
+  "project": "GPFCO",
+  "status": "scaffold",
+  "default_mode": "example",
+  "paths_relative_to": "repository_root",
+  "modes": {
+    "example": {
+      "input_dir": "data/example",
+      "input_stage": "filtered_counts",
+      "work_dir": "work/example",
+      "output_dir": "results/example"
+    },
+    "full": {
+      "input_dir": "local/full",
+      "input_stage": "source_tables",
+      "work_dir": "work/full",
+      "output_dir": "results/full"
+    }
+  },
+  "example_files": {
+    "counts": "counts.tsv",
+    "environment": "environment.tsv",
+    "coordinates": "coordinates.tsv",
+    "context": "context.tsv"
+  },
+  "join_key": "sample_id",
+  "stages": [
+    {
+      "id": "01",
+      "methods": "3.1",
+      "script_stem": "scripts/01_preprocessing",
+      "depends_on": []
+    },
+    {
+      "id": "02",
+      "methods": "3.2",
+      "script_stem": "scripts/02_clustering_stability",
+      "depends_on": [
+        "01"
+      ]
+    },
+    {
+      "id": "03",
+      "methods": "3.3",
+      "script_stem": "scripts/03_alpha_diversity",
+      "depends_on": [
+        "01",
+        "02"
+      ]
+    },
+    {
+      "id": "04",
+      "methods": "3.4",
+      "script_stem": "scripts/04_ecological_annotation",
+      "depends_on": [
+        "01",
+        "02"
+      ]
+    },
+    {
+      "id": "05",
+      "methods": "3.5",
+      "script_stem": "scripts/05_composition_environment",
+      "depends_on": [
+        "01",
+        "02"
+      ]
+    }
+  ],
+  "study_settings": {
+    "soil_fields": [
+      "ph",
+      "organic_c",
+      "total_n",
+      "total_ca",
+      "total_p",
+      "total_k"
+    ],
+    "coordinate_fields": [
+      "latitude",
+      "longitude"
+    ],
+    "minimum_populated_fields": 7,
+    "minimum_prevalence": 0.05,
+    "ward_method": "ward.D2",
+    "min_samples_per_category": 25,
+    "min_studies_per_category": 3,
+    "fungaltraits_version": "1.2",
+    "permdisp": {
+      "permutations": 9999,
+      "seed": 123,
+      "permutation_design": "unrestricted"
+    },
+    "p_adjustment": "BH"
+  }
+}
