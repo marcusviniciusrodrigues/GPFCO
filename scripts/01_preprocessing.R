@@ -1,17 +1,4 @@
-# GPFCO | 01 Data and preprocessing
-# Manuscript: Methods 3.1 and the transformation in 3.2.
-# Purpose: Align count and metadata tables and prepare both abundance scales.
-# Authors: Study team listed in CITATION.cff. Adapted workflow for this repository.
-# Method: GlobalFungi 5 (10.1038/s41597-020-0567-7). https://vegandevs.github.io/vegan/reference/decostand.html
-# Inputs: Two compressed TSVs, one row per sample_ID, integer ITS1 + ITS2 counts.
-# Assumptions: Recorded zeros are observations. Censored metadata are preserved as text.
-# Parameters: GPFCO_INPUT selects filtered data/ or raw local/full/. See scripts/README.md.
-# Randomness: Deterministic.
-# Run: Rscript --vanilla scripts/01_preprocessing.R
-# Outputs: work/<mode>/<run>/01/ Aligned matrices, selected metadata and counts of retained rows and columns.
-# Example limits: Prevalence requires the original eligible cohort. Skip filtering for the deposited pair.
-# Provenance: sources.tsv, versions.tsv and run.txt. See environment/renv.lock.
-# Reuse: See the repository terms and the original data providers' conditions.
+# Methods 3.1-3.2 | Match samples and calculate relative abundances and Hellinger profiles.
 
 source("environment/runtime.R")
 script <- "scripts/01_preprocessing.R"

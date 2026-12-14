@@ -1,17 +1,4 @@
-# GPFCO | 03 Within-cluster diversity
-# Manuscript: Methods 3.3 and Figures 1 and 2.
-# Purpose: Estimate richness in the retained taxa and describe Shannon diversity.
-# Authors: Study team listed in CITATION.cff. Adapted workflow for this repository.
-# Method: Equations 1 and 2. https://vegandevs.github.io/vegan/reference/diversity.html
-# Inputs: 01/inputs.rds and 02/partition.rds, joined by sample_ID.
-# Assumptions: Only the spatial display excludes missing or out-of-range coordinates.
-# Parameters: Bias-corrected Chao1 even when F2 = 0, natural logarithms for Shannon.
-# Randomness: Deterministic.
-# Run: Rscript --vanilla scripts/03_alpha_diversity.R
-# Outputs: work/<mode>/<run>/03/ Sample and cluster summaries, richness boxplots and a common-scale map.
-# Example limits: Richness is conditional on the retained taxon set.
-# Provenance: sources.tsv, versions.tsv and run.txt. See environment/renv.lock.
-# Reuse: See the repository terms and the original data providers' conditions.
+# Methods 3.3 | Estimate Chao1 richness and Shannon diversity for retained taxa.
 
 source("environment/runtime.R")
 script <- "scripts/03_alpha_diversity.R"

@@ -1,17 +1,4 @@
-# GPFCO | 04 Ecological annotation
-# Manuscript: Methods 3.4 and Figures 3 and 4.
-# Purpose: Describe geographic coverage, habitats, primary lifestyles and indicator taxa.
-# Authors: Study team listed in CITATION.cff. Adapted workflow for this repository.
-# Method: microeco 2.3.0, FungalTraits 1.2 and https://emf-creaf.github.io/indicspecies/reference/multipatt.html
-# Inputs: 01/inputs.rds and 02/partition.rds, sample metadata and relative abundances.
-# Assumptions: The independent study key is paper_ID. Missing lifestyle assignments remain unclassified.
-# Parameters: At least 25 samples and 3 studies. Reconstructed single-group IndVal.g on relative abundances.
-# Randomness: Seed 123 and 9999 unrestricted permutations are explicit reconstruction choices.
-# Run: Rscript --vanilla scripts/04_ecological_annotation.R
-# Outputs: work/<mode>/<run>/04/ Study-balanced profiles, trait matches, indicator statistics and PDF plots.
-# Example limits: The original indicator permutation settings were not fully documented.
-# Provenance: sources.tsv, versions.tsv and run.txt. See environment/renv.lock.
-# Reuse: See the repository terms and the original data providers' conditions.
+# Methods 3.4 | Compare regions, habitats and fungal lifestyles, and identify indicator taxa.
 
 source("environment/runtime.R")
 script <- "scripts/04_ecological_annotation.R"

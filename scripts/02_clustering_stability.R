@@ -1,17 +1,4 @@
-# GPFCO | 02 Clustering and stability
-# Manuscript: Methods 3.2 and Results 1.1.
-# Purpose: Select the Ward cut, refine with Lloyd, then quantify agreement and stability.
-# Authors: Study team listed in CITATION.cff. Adapted workflow for this repository.
-# Method: stats 4.6.1 and cluster 2.1.8.2. https://stat.ethz.ch/R-manual/R-devel/library/stats/html/hclust.html
-# Inputs: 01/inputs.rds, sample-by-taxon Hellinger matrix and counts.
-# Assumptions: Taxa define the groups. No geographic or environmental predictors enter the fit.
-# Parameters: Ward.D2 over k = 2 to 12, Lloyd from Ward centroids, up to 1000 iterations.
-# Randomness: Reconstructed bootstrap, seed 20261028 + replicate. GPFCO_BOOT defaults to 1000.
-# Run: Rscript --vanilla scripts/02_clustering_stability.R
-# Outputs: work/<mode>/<run>/02/ Ward and refined labels, silhouette scan, PCA, ARI and bootstrap records.
-# Example limits: Empty communities are omitted only within the draw that produced them.
-# Provenance: sources.tsv, versions.tsv and run.txt. See environment/renv.lock.
-# Reuse: See the repository terms and the original data providers' conditions.
+# Methods 3.2 | Refine Ward clusters with k-means and assess stability by resampling taxa.
 
 source("environment/runtime.R")
 script <- "scripts/02_clustering_stability.R"

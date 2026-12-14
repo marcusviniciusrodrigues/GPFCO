@@ -1,17 +1,4 @@
-# GPFCO | 05 Composition and environmental associations
-# Manuscript: Methods 3.5 and Figure 5, with a numerical companion to Table 1.
-# Purpose: Describe compositional separation, dispersion and soil associations.
-# Authors: Study team listed in CITATION.cff. Adapted workflow for this repository.
-# Method: vegan 2.7-6. https://vegandevs.github.io/vegan/reference/ and scripts/README.md.
-# Inputs: 01/inputs.rds and 02/partition.rds. Stages 03 and 04 supply comparison summaries.
-# Assumptions: PERMANOVA describes groups fitted on the same matrix. Soil models use complete cases.
-# Parameters: Median PERMDISP, separate BH families, RDA on Hellinger and capscale on relative abundance.
-# Randomness: 9999 unrestricted permutations, seed 123 reset per test. PERMANOVA settings are reconstructed.
-# Run: Rscript --vanilla scripts/05_composition_environment.R
-# Outputs: work/<mode>/<run>/05/ Global dispersion, pairwise tests, ordinations, marginal F statistics, plots and comparison.
-# Example limits: Requires variation, sufficient complete cases and a full-rank predictor matrix.
-# Provenance: sources.tsv, versions.tsv and run.txt. See environment/renv.lock.
-# Reuse: See the repository terms and the original data providers' conditions.
+# Methods 3.5 | Compare community composition and dispersion across clusters and assess soil associations.
 
 source("environment/runtime.R")
 script <- "scripts/05_composition_environment.R"
