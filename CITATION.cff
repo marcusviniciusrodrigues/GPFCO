@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "Please cite this repository with its commit or release identifier and cite the original data sources separately."
+title: "GPFCO — Global patterns of fungal community organization along a compositional continuum"
+authors:
+  - family-names: "Rodrigues"
+    given-names: "Marcus Vinicius da Silva"
+  - family-names: "Moura"
+    given-names: "Emily Vitorya de"
+  - family-names: "Schloter"
+    given-names: "Michael"
+  - family-names: "Rocha"
+    given-names: "Ulisses"
+  - family-names: "Lizzi"
+    given-names: "Elisangela Aparecida da Silva"
+  - family-names: "Bressan"
+    given-names: "Glaucia Maria"
+repository-code: "https://github.com/marcusviniciusrodrigues/GPFCO"
+keywords:
+  - fungal ecology
+  - community composition
+  - microbial biogeography
+  - GlobalFungi
+  - functional guilds
