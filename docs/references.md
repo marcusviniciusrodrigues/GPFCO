@@ -1,6 +1,6 @@
 # Method references
 
-These links help contributors document implementations. The study manuscript defines the analysis choices. Record the exact package version, function and non-default arguments in each script. These documentation links do not establish which implementation the authors used.
+We share these resources to help researchers and other interested readers understand each step of our study and adapt our methods to their own work.
 
 | Stage | Documentation |
 |---|---|
